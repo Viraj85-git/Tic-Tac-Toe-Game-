@@ -1,0 +1,96 @@
+:root{
+  --bg: linear-gradient(135deg,#0f172a,#001219);
+  --card:#0b1220;
+  --accent: #00d4ff;
+  --glass: rgba(255,255,255,0.04);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  background: var(--bg);
+  color:#e6eef8;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:30px;
+}
+
+.container{
+  width:min(540px,96vw);
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  border-radius:14px;
+  padding:22px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  text-align:center;
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+h1{
+  margin:0 0 14px 0;
+  font-size:28px;
+  letter-spacing:0.6px;
+}
+
+.board{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+  margin:18px auto;
+  width:min(380px,90%);
+}
+
+.cell{
+  aspect-ratio:1/1;
+  font-size:64px;
+  background:var(--glass);
+  border:1px solid rgba(255,255,255,0.03);
+  border-radius:10px;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:transform 0.12s ease, background 0.12s;
+  color:#e6eef8;
+  user-select:none;
+}
+
+.cell:hover{ transform:translateY(-4px); }
+.cell:active{ transform:translateY(-1px) scale(0.99); }
+
+.cell.x{ color:#ffd166; font-weight:700; }
+.cell.o{ color:#7ee7c0; font-weight:700; }
+
+.info{ margin-top:10px; }
+#status{ margin:0; font-weight:600; }
+#status span{ padding:6px 10px; border-radius:8px; background:rgba(255,255,255,0.03); }
+
+.controls{ margin-top:12px; display:flex; gap:10px; justify-content:center; }
+.controls button{
+  padding:8px 12px;
+  border-radius:10px;
+  border: none;
+  background: rgba(255,255,255,0.04);
+  color:inherit;
+  cursor:pointer;
+  font-weight:600;
+}
+.controls button:hover{ transform:translateY(-3px); }
+
+.scoreboard{
+  display:flex;
+  gap:12px;
+  justify-content:space-around;
+  margin-top:14px;
+  font-weight:700;
+}
+
+.hidden{ display:none; }
+
+footer{ margin-top:14px; color:rgba(255,255,255,0.5); font-size:12px; }
+@media (max-width:420px){
+  .cell{ font-size:44px; }
+  h1{ font-size:20px; }
+}

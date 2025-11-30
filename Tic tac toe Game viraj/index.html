@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic Tac Toe - College Submission</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Tic Tac Toe</h1>
+    <div class="board" id="board">
+      <!-- 9 cells -->
+      <button class="cell" data-index="0"></button>
+      <button class="cell" data-index="1"></button>
+      <button class="cell" data-index="2"></button>
+      <button class="cell" data-index="3"></button>
+      <button class="cell" data-index="4"></button>
+      <button class="cell" data-index="5"></button>
+      <button class="cell" data-index="6"></button>
+      <button class="cell" data-index="7"></button>
+      <button class="cell" data-index="8"></button>
+    </div>
+
+    <div class="info">
+      <p id="status">Turn: <span id="turn">X</span></p>
+      <p id="result" class="hidden"></p>
+    </div>
+
+    <div class="controls">
+      <button id="restart">New Game</button>
+      <button id="resetScore">Reset Score</button>
+    </div>
+
+    <div class="scoreboard">
+      <div>X Wins: <span id="xScore">0</span></div>
+      <div>O Wins: <span id="oScore">0</span></div>
+      <div>Draws: <span id="drawScore">0</span></div>
+    </div>
+
+    <footer>
+      <small>Two-player local game • Good luck for your college submission 👊</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
